@@ -1278,13 +1278,13 @@ main > section {
 }
 
 .transport-item h3 {
-  font: 700 17px/1.5 var(--korean);
+  font: 700 18px/1.5 var(--korean);
   margin: 0 0 13px;
 }
 
 .transport-item p,
 .transport-item .transit-text {
-  font: 600 15px/1.85 var(--korean);
+  font: 600 16px/1.85 var(--korean);
   color: #514a44;
   word-break: keep-all;
   white-space: pre-line;
@@ -1297,7 +1297,7 @@ main > section {
   gap: 8px;
   margin: 6px 0;
   align-items: flex-start;
-  font: 600 15px/1.85 var(--korean);
+  font: 600 16px/1.85 var(--korean);
   color: #514a44;
   min-width: 0;
 }

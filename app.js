@@ -589,7 +589,7 @@
       $('likeStatus').textContent='';
     } catch(error) {
       console.info('wedding_likes table unavailable:',error.message);
-      $('likeStatus').textContent='아직 보내주신 하트가 없어요. 첫 하트의 주인공이 되어주세요!';
+      $('likeStatus').textContent='error';
     }
   }
   likeButton.addEventListener('click',async()=>{
@@ -819,7 +819,7 @@
       updateMoreGuests();
     } catch(error) {
       console.warn('Guestbook read failed:',error);
-      if(sequence===guestFetchSequence) showMessageState('캐릭터를 만들어 첫 번째 축하 메시지를 남겨주세요!');
+      if(sequence===guestFetchSequence) showMessageState('error');
     } finally {
       loadingMoreGuests=false;
       $('refreshGuestbook').disabled=false;
