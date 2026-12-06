@@ -880,7 +880,7 @@
   } else document.querySelectorAll('[data-reveal]').forEach(el=>el.classList.add('is-visible'));
 })();
 
-/* ===== 개발자 도구 접근 제한 
+/* ===== 개발자 도구 접근 제한 ===== */
 
 (() => {
   const warning =
@@ -910,4 +910,3 @@
     e.preventDefault();
   });
 })();
-===== */
