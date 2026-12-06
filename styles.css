@@ -93,7 +93,7 @@ summary:focus-visible {
   padding: 15px 18px;
   min-height: 50px;
   color: var(--body);
-  font: 700 16px/1.4 var(--korean);
+  font: 600 14px/1.4 var(--korean);
 }
 
 .line-button span { font: 500 18px var(--sans); }
@@ -157,7 +157,7 @@ main > section {
 .section-korean {
   color: var(--body);
   word-break: keep-all;
-  font: 700 16px/1.8 var(--korean);
+  font: 600 16px/1.8 var(--korean);
   margin: 10px auto 0px;
 }
 
@@ -757,7 +757,7 @@ main > section {
 
 /* ===== 바로가기 ===== */
 
-.quick-links-section .serif-title { font-size: clamp(44px,11.7vw,62px); }
+.quick-links-section .serif-title { font-size: clamp(44px,11.7vw,52px); }
 
 .quick-links-section .section-korean {
   margin-top: 12px;
@@ -1278,13 +1278,13 @@ main > section {
 }
 
 .transport-item h3 {
-  font: 700 18px/1.5 var(--korean);
+  font: 700 17px/1.5 var(--korean);
   margin: 0 0 13px;
 }
 
 .transport-item p,
 .transport-item .transit-text {
-  font: 700 16px/1.85 var(--korean);
+  font: 600 15px/1.85 var(--korean);
   color: #514a44;
   word-break: keep-all;
   white-space: pre-line;
@@ -1297,7 +1297,7 @@ main > section {
   gap: 8px;
   margin: 6px 0;
   align-items: flex-start;
-  font: 700 16px/1.85 var(--korean);
+  font: 600 15px/1.85 var(--korean);
   color: #514a44;
   min-width: 0;
 }
@@ -1708,7 +1708,7 @@ main > section {
 
 .form-submit {
   width: 100%;
-  font-size: 16px;
+  font-size: 13px;
 }
 
 .form-notice {
