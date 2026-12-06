@@ -76,7 +76,6 @@ const ACCOUNTS = {
 
 const BOOK_IMAGES = {
   cover: `${IMAGE_BASE}AAC_0383.jpg`,
-
   chapter: {
     story: `${IMAGE_BASE}AAC_0098.jpg`,
     love: `${IMAGE_BASE}HSY_2152.jpg`
