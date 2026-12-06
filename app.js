@@ -420,7 +420,30 @@
     if(n){const marker=document.createElement('span');marker.className=`line-circle line-${n[1]}`;marker.textContent=n[1];row.append(marker);}
     const description=document.createElement('span');description.textContent=line.replace(/^\d+호선\s*:\s*/,'');row.append(description);subwayBox.append(row);
   });
-  const busBox=$('busInfo');bus.forEach(line=>{const p=document.createElement('p');p.className='transit-text';p.textContent=line;busBox.append(p);});
+  const busBox = $('busInfo');
+
+  bus.forEach(line => {
+    const separator = line.indexOf(':');
+    const group = document.createElement('div');
+    group.className = 'bus-group';
+
+    const title = document.createElement('strong');
+    title.className = 'bus-title';
+
+    const routes = document.createElement('p');
+    routes.className = 'transit-text';
+
+    if (separator !== -1) {
+      title.textContent = line.slice(0, separator).trim();
+      routes.textContent = line.slice(separator + 1).trim();
+      group.append(title);
+    } else {
+      routes.textContent = line;
+    }
+
+    group.append(routes);
+    busBox.append(group);
+  });
   if(!bus.length) document.querySelector('.bus-details').hidden=true;
 
   /* Account list, retains original account data as supplied. */
@@ -855,4 +878,35 @@
     }),{rootMargin:'0px 0px 55px 0px',threshold:.06});
     document.querySelectorAll('[data-reveal]').forEach(el=>io.observe(el));
   } else document.querySelectorAll('[data-reveal]').forEach(el=>el.classList.add('is-visible'));
+})();
+
+/* ===== 개발자 도구 접근 제한 ===== */
+
+(() => {
+  const warning =
+    '본 모바일 청첩장은 개인정보 보호를 위해\n' +
+    '개발자 도구 사용을 제한하고 있습니다.\n\n' +
+    '신랑·신부 및 하객의 개인정보 보호를 위해\n' +
+    '협조 부탁드립니다.';
+
+  document.addEventListener('keydown', (e) => {
+    const key = e.key.toLowerCase();
+    const modifier = e.ctrlKey || e.metaKey;
+
+    if (
+      key === 'f12' ||
+      (modifier && e.shiftKey &&
+        ['i', 'j', 'c'].includes(key)) ||
+      (e.metaKey && e.altKey &&
+        ['i', 'j', 'c', 'u'].includes(key)) ||
+      (modifier && key === 'u')
+    ) {
+      e.preventDefault();
+      alert(warning);
+    }
+  });
+
+  document.addEventListener('contextmenu', (e) => {
+    e.preventDefault();
+  });
 })();
