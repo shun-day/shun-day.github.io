@@ -251,18 +251,10 @@
     });
   }
 
-  /* A gallery that includes the photos already specified in PHOTOS and BOOK_IMAGES. */
-  const gallery = [];
-  const known = new Set();
-  function addGallery(src, alt) {
-    if (!src || known.has(src)) return;
-    known.add(src);gallery.push({src,alt});
-  }
-  allPhotos.forEach((photo,i) => addGallery(photo.src,photo.alt || `웨딩 사진 ${i+1}`));
-  addGallery(pics.cover,'청첩장 표지 사진');
-  addGallery(pics.contents,'웨딩 사진');
-  addGallery(pics.inside,'함께한 순간');
-  Object.values(pics.chapter || {}).forEach((src,i) => addGallery(src,`우리의 추억 ${i+1}`));
+  const gallery = allPhotos.map((photo, i) => ({
+      src: photo.src,
+      alt: photo.alt || `웨딩 사진 ${i + 1}`
+  }));
   // Native horizontal gallery: all four-image editorial spreads are mounted
   // in a single scrollable rail. Mobile browsers handle momentum and touch
   // natively; no touchend thresholds, page re-rendering or nav buttons.
@@ -574,7 +566,7 @@
       $('likeStatus').textContent='';
     } catch(error) {
       console.info('wedding_likes table unavailable:',error.message);
-      $('likeStatus').textContent='하트 집계를 사용하려면 동봉된 supabase-likes.sql을 1회 실행해 주세요.';
+      $('likeStatus').textContent='아직 보내주신 하트가 없어요. 첫 하트의 주인공이 되어주세요!';
     }
   }
   likeButton.addEventListener('click',async()=>{
@@ -611,8 +603,12 @@
       : '신랑·신부와 함께하는 우리의 원판사진';
   }
   function centerPortrait() {
-    const stage=$('portraitStage');
-    portraitViewport.scrollLeft=Math.max(0,(stage.scrollWidth-portraitViewport.clientWidth)/2);
+    portraitViewport.scrollLeft = Math.max(
+        0,
+        (portraitViewport.scrollWidth -
+         portraitViewport.clientWidth) / 2
+    );
+
     updatePortraitHint();
   }
   addEventListener('resize',updatePortraitHint,{passive:true});
@@ -800,7 +796,7 @@
       updateMoreGuests();
     } catch(error) {
       console.warn('Guestbook read failed:',error);
-      if(sequence===guestFetchSequence) showMessageState('축하 메시지를 불러오지 못했습니다. 새로고침을 눌러 주세요.');
+      if(sequence===guestFetchSequence) showMessageState('캐릭터를 만들어 첫 번째 축하 메시지를 남겨주세요!');
     } finally {
       loadingMoreGuests=false;
       $('refreshGuestbook').disabled=false;

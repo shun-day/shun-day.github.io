@@ -20,55 +20,65 @@ const WEDDING = {
   contactBride: '010-9533-3988'
 };
 
-const IMAGE_BASE = './images/MYBOX/';
+const IMAGE_BASE = './images/';
 const PHOTOS = [
-  { src: `${IMAGE_BASE}HSY_2860.JPG`, alt: '웨딩 사진 01' },
-  { src: `${IMAGE_BASE}HSY_2993.JPG`, alt: '웨딩 사진 02' },
-  { src: '', alt: '웨딩 사진 03' },
-  { src: '', alt: '웨딩 사진 04' },
-  { src: '', alt: '웨딩 사진 05' },
-  { src: '', alt: '웨딩 사진 06' },
-  { src: '', alt: '웨딩 사진 07' },
-  { src: '', alt: '웨딩 사진 08' },
-  { src: '', alt: '웨딩 사진 09' },
-  { src: '', alt: '웨딩 사진 10' },
-  { src: '', alt: '웨딩 사진 11' },
-  { src: '', alt: '웨딩 사진 12' },
-  { src: '', alt: '웨딩 사진 13' },
-  { src: '', alt: '웨딩 사진 14' },
-  { src: '', alt: '웨딩 사진 15' },
-  { src: '', alt: '웨딩 사진 16' },
-  { src: '', alt: '웨딩 사진 17' },
-  { src: '', alt: '웨딩 사진 18' },
-  { src: '', alt: '웨딩 사진 19' },
-  { src: '', alt: '웨딩 사진 20' }
+  
+  { src: `${IMAGE_BASE}add_4.jpeg`, alt: '웨딩 사진 26' },
+  { src: `${IMAGE_BASE}AAC_0213.JPG`, alt: '웨딩 사진 02' },
+  { src: `${IMAGE_BASE}AAC_0258.JPG`, alt: '웨딩 사진 03' },
+  { src: `${IMAGE_BASE}AAC_0304.JPG`, alt: '웨딩 사진 04' },
+
+  { src: `${IMAGE_BASE}HSY_1803.JPG`, alt: '웨딩 사진 06' },
+  { src: `${IMAGE_BASE}HSY_1830.JPG`, alt: '웨딩 사진 07' },
+  { src: `${IMAGE_BASE}HSY_1864.JPG`, alt: '웨딩 사진 08' },
+  { src: `${IMAGE_BASE}HSY_1939.JPG`, alt: '웨딩 사진 09' },
+
+  { src: `${IMAGE_BASE}HSY_2013.JPG`, alt: '웨딩 사진 10' },
+  { src: `${IMAGE_BASE}HSY_2067.JPG`, alt: '웨딩 사진 11' },
+  { src: `${IMAGE_BASE}HSY_2163.JPG`, alt: '웨딩 사진 13' },
+  { src: `${IMAGE_BASE}add_2.jpeg`, alt: '웨딩 사진 24' },
+
+  { src: `${IMAGE_BASE}HSY_2260.JPG`, alt: '웨딩 사진 14' },
+  { src: `${IMAGE_BASE}HSY_2269.JPG`, alt: '웨딩 사진 15' },
+  { src: `${IMAGE_BASE}HSY_2306.JPG`, alt: '웨딩 사진 16' },
+  { src: `${IMAGE_BASE}HSY_2328.JPG`, alt: '웨딩 사진 17' },
+
+  { src: `${IMAGE_BASE}add_5.jpeg`, alt: '웨딩 사진 27' },
+  { src: `${IMAGE_BASE}HSY_2354.JPG`, alt: '웨딩 사진 18' },
+  { src: `${IMAGE_BASE}HSY_2405.JPG`, alt: '웨딩 사진 19' },
+  { src: `${IMAGE_BASE}HSY_2440.JPG`, alt: '웨딩 사진 20' },
+
+  { src: `${IMAGE_BASE}add_1.jpeg`, alt: '웨딩 사진 12' },
+  { src: `${IMAGE_BASE}HSY_2622.JPG`, alt: '웨딩 사진 21' },
+  { src: `${IMAGE_BASE}HSY_2589.JPG`, alt: '웨딩 사진 23' },
+  { src: `${IMAGE_BASE}add_3.jpeg`, alt: '웨딩 사진 25' },
+
+  { src: `${IMAGE_BASE}HSY_2861.JPG`, alt: '웨딩 사진 22' },
+  { src: `${IMAGE_BASE}AAC_0166.JPG`, alt: '웨딩 사진 01' },
+  { src: `${IMAGE_BASE}AAC_0416.JPG`, alt: '웨딩 사진 05' },
+  { src: `${IMAGE_BASE}add_6.jpeg`, alt: '웨딩 사진 28' },
 ];
 
 // 양가 각 3개(총 6개)의 계좌정보 자리. 원하는 구분 이름으로 바꿔도 됩니다.
 const ACCOUNTS = {
   bride: [
-    { label: '신부', bank: '국민은행', number: '384902-0407-3478', holder: '박시연' },
-    { label: '신부 아버지 (박경정)', bank: '가가', number: '나', holder: '박경정' },
-    { label: '신부 어머니 (김소영)', bank: '라', number: '다', holder: '김소영' }
+    { label: '신부', bank: '국민은행', number: '384902-04-073478', holder: '박시연' },
+    { label: '신부 아버지', bank: '신한은행', number: '110-574-562984', holder: '박경정' },
+    { label: '신부 어머니', bank: '농협은행', number: '301-0335-5229-91', holder: '김소영' }
   ],
   groom: [
-    { label: '신랑', bank: '신', number: '랑', holder: '고대영' },
-    { label: '신랑 아버지', bank: '아', number: '버', holder: '지' },
-    { label: '신랑 어머니', bank: '어', number: '머', holder: '니' }
+    { label: '신랑', bank: '국민은행', number: '073002-04-199063', holder: '고대영' },
+    { label: '신랑 아버지', bank: '국민은행', number: '073-24-0416-601', holder: '고형석' },
+    { label: '신랑 어머니', bank: '국민은행', number: '759702-04-111794', holder: '이정희' }
   ]
 };
 
 
 const BOOK_IMAGES = {
-  cover: `${IMAGE_BASE}AAC_0109.jpg`,
-  inside: `${IMAGE_BASE}HSY_2993.JPG`,
-  contents: `${IMAGE_BASE}HSY_2622.JPG`,
+  cover: `${IMAGE_BASE}AAC_0383.jpg`,
 
   chapter: {
-    story: `${IMAGE_BASE}AAC_0403.jpg`,
-    day: `${IMAGE_BASE}HSY_2087.JPG`,
-    venue: `${IMAGE_BASE}HSY_2308.JPG`,
-    gallery: `${IMAGE_BASE}HSY_2922.JPG`,
-    love: `${IMAGE_BASE}HSY_2682.JPG`
+    story: `${IMAGE_BASE}AAC_0098.jpg`,
+    love: `${IMAGE_BASE}HSY_2152.jpg`
   }
 };
