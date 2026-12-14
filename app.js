@@ -184,7 +184,6 @@
   );
   
   setText('invitationText', W.greeting);
-  $('storySignature').innerHTML = `${escapeHTML(W.bride)} <span class="name-separator" aria-hidden="true">·</span> ${escapeHTML(W.groom)}`;
 
   function assignPhoto(id, candidates) {
     const img = $(id);
