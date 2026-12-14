@@ -967,24 +967,24 @@ main > section {
 .signature .name-separator {
   font-family: var(--korean);
   font-style: normal;
-  font-weight: 500;
-  color: var(--accent);
+  font-weight: 700;
+  color: #967478;
   vertical-align: middle;
   display: inline-block;
   line-height: 1;
   letter-spacing: 0;
-  font-size: max(14px,.82em);
-  margin: 0 .65em;
-  transform: translateY(-.06em);
+  font-size: .72em;
+  margin: 0 .55em;
+  transform: translateY(-.04em);
 }
 
 .invitation-text {
-  margin: 52px auto 35px;
+  margin: 44px auto 28px;
   white-space: pre-line;
   word-break: keep-all;
-  color: var(--body);
+  color: #564d45;
   max-width: 400px;
-  font: 500 16px / 2.35 var(--korean);
+  font: 500 16px/2.05 var(--korean);
 }
 
 .story-photo {
@@ -994,9 +994,9 @@ main > section {
 }
 
 .signature {
-  font: 600 14px var(--korean);
-  letter-spacing: .05em;
-  margin-top: 20px;
+  font: 600 18px/1.5 var(--korean);
+  letter-spacing: .08em;
+  margin-top: 18px;
 }
 
 .story.content-section { padding-bottom: 42px; }
