@@ -69,14 +69,15 @@ summary:focus-visible {
 }
 
 .serif-title {
-  font: 500 clamp(47px,12vw,74px)/.93 var(--serif);
+  font: 500 clamp(22px, 5.6vw, 28px)/1.35 var(--korean);
   letter-spacing: -.025em;
   margin: 0;
   color: var(--ink);
+  overflow-wrap: break-word;
 }
 
 .serif-title em {
-  font-weight: 400;
+  font: inherit;
   color: var(--accent);
 }
 
@@ -93,7 +94,7 @@ summary:focus-visible {
   padding: 15px 18px;
   min-height: 50px;
   color: var(--body);
-  font: 600 14px/1.4 var(--korean);
+  font: 600 11.9px/1.4 var(--korean);
 }
 
 .line-button span { font: 500 18px var(--sans); }
@@ -105,7 +106,7 @@ summary:focus-visible {
   text-align: center;
   min-height: 49px;
   padding: 12px 18px;
-  font: 700 16px/1.4 var(--korean);
+  font: 700 13.6px/1.4 var(--korean);
   border-radius: 0;
   border: 1px solid var(--accent);
   background: var(--accent);
@@ -121,7 +122,7 @@ summary:focus-visible {
   text-align: center;
   min-height: 49px;
   padding: 12px 18px;
-  font: 700 16px/1.4 var(--korean);
+  font: 700 13.6px/1.4 var(--korean);
   border-radius: 0;
   border: 1px solid #B5AFA8;
   background: transparent;
@@ -137,7 +138,7 @@ body {
   font-weight: 500;
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
-  font-size: 16px;
+  font-size: 13.6px;
   line-height: 1.7;
 }
 
@@ -157,15 +158,15 @@ main > section {
 .section-korean {
   color: var(--body);
   word-break: keep-all;
-  font: 500 16px/1.8 var(--korean);
-  margin: 10px auto 0px;
+  font: 500 13.6px/1.8 var(--korean);
+  margin: 6px auto 0;
 }
 
 .eyebrow {
   color: var(--accent);
-  font: 600 14px / 1.4 var(--sans);
+  font: 600 11.9px / 1.4 var(--sans);
   letter-spacing: .12em;
-  margin: 0px 0px 9px;
+  margin: 0 0 6px;
 }
 
 .content-section {
@@ -235,14 +236,14 @@ main > section {
 }
 
 .opening-eyebrow {
-  font: 600 14px/1.5 var(--sans);
+  font: 600 11.9px/1.5 var(--sans);
   letter-spacing: .25em;
   color: var(--muted);
   margin: 0 0 11px;
 }
 
 .opening-title {
-  font: 500 clamp(34px,9vw,49px)/.98 var(--serif);
+  font: 500 clamp(28.9px,7.65vw,41.65px)/.98 var(--serif);
   letter-spacing: -.035em;
   margin: 0 0 11px;
   color: var(--ink);
@@ -254,7 +255,7 @@ main > section {
 }
 
 .opening-subtitle {
-  font: 500 16px/1.8 var(--korean);
+  font: 500 13.6px/1.8 var(--korean);
   color: var(--muted);
   margin: 0;
 }
@@ -301,7 +302,7 @@ main > section {
 }
 
 .envelope-card-kicker {
-  font: 600 13px/1.25 var(--sans);
+  font: 600 11.05px/1.25 var(--sans);
   letter-spacing: .03em;
   color: var(--muted);
 }
@@ -354,7 +355,7 @@ main > section {
 .envelope-printed-names {
   display: block;
   margin-top: 3%;
-  font: 600 clamp(20px,4.3vw,22px)/1.2 var(--korean);
+  font: 600 clamp(17px,3.66vw,18.7px)/1.2 var(--korean);
   white-space: pre-wrap;
   letter-spacing: .2em;
   color: var(--muted);
@@ -380,7 +381,7 @@ main > section {
   bottom: 3%;
   margin: 0;
   color: var(--muted);
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .12em;
 }
 
@@ -409,7 +410,7 @@ main > section {
   border-bottom: 1px solid #B5AFA8;
   background: transparent;
   color: var(--body);
-  font: 700 14px var(--korean);
+  font: 700 11.9px var(--korean);
 }
 
 .opening-action span {
@@ -418,7 +419,7 @@ main > section {
 }
 
 .opening-footnote {
-  font: 600 14px/1.5 var(--sans);
+  font: 600 11.9px/1.5 var(--sans);
   letter-spacing: .18em;
   color: var(--muted);
   margin: 15px 0 0;
@@ -426,14 +427,14 @@ main > section {
 
 .envelope-card-names {
   color: var(--body);
-  font: 700 clamp(17px, 4.7vw, 23px) / 1.2 var(--korean);
+  font: 700 clamp(14.45px, 4vw, 19.55px) / 1.2 var(--korean);
   letter-spacing: .02em;
 }
 
 /* ===== 상단 메뉴 및 배경음악 ===== */
 
 .header-brand {
-  font: 600 25px/1 var(--serif);
+  font: 600 21.25px/1 var(--serif);
   letter-spacing: .02em;
 }
 
@@ -452,7 +453,7 @@ main > section {
   gap: 8px;
   background: transparent;
   color: var(--body);
-  font: 700 14px var(--korean);
+  font: 700 11.9px var(--korean);
 }
 
 .menu-lines {
@@ -490,7 +491,7 @@ main > section {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .16em;
   color: var(--accent);
 }
@@ -504,7 +505,7 @@ main > section {
 }
 
 .quick-menu-panel h2 {
-  font: italic 500 62px var(--serif);
+  font: italic 500 52.7px var(--serif);
   margin: 25px 0 15px;
 }
 
@@ -514,11 +515,11 @@ main > section {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  font: 700 17px var(--korean);
+  font: 700 14.45px var(--korean);
 }
 
 .quick-menu-panel nav a small {
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   color: var(--muted);
 }
 
@@ -561,7 +562,7 @@ main > section {
 
 .header-caption {
   color: var(--muted);
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .12em;
 }
 
@@ -656,7 +657,7 @@ main > section {
 /* ===== 표지 ===== */
 
 .hero-kicker {
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .2em;
   color: var(--accent);
   margin-bottom: 11px;
@@ -688,19 +689,19 @@ main > section {
   position: absolute;
   right: 13px;
   bottom: 7px;
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .2em;
   color: var(--muted);
 }
 
 .hero-script {
-  font: italic 500 32px/1 var(--serif);
+  font: italic 500 27.2px/1 var(--serif);
   color: var(--accent);
   margin: 0 0 17px;
 }
 
 .hero-location {
-  font: 500 16px/1.8 var(--korean);
+  font: 500 13.6px/1.8 var(--korean);
   color: var(--muted);
   margin: 0;
 }
@@ -711,7 +712,7 @@ main > section {
   align-items: center;
   gap: 8px;
   margin-top: 24px;
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .16em;
   color: var(--muted);
 }
@@ -721,7 +722,7 @@ main > section {
 .hero-date {
   letter-spacing: .13em;
   margin: 0 0 9px;
-  font: 600 15px var(--sans);
+  font: 600 12.75px var(--sans);
 }
 
 .hero-names .name-separator {
@@ -732,7 +733,7 @@ main > section {
   display: inline-block;
   line-height: 1;
   letter-spacing: 0;
-  font-size: max(14px,.46em);
+  font-size: max(11.9px,.46em);
   margin: 0 .32em;
   transform: translateY(-.06em);
   font-weight: 400;
@@ -746,7 +747,7 @@ main > section {
 
 .hero-names {
   letter-spacing: -.045em;
-  font: 400 clamp(37px, 9vw, 53px) / 1.3 var(--korean);
+  font: 400 clamp(31.45px, 7.65vw, 45.05px) / 1.3 var(--korean);
   margin: 0px 0px 17px;
 }
 
@@ -785,7 +786,7 @@ main > section {
   gap: 5px;
   min-width: 0;
   margin: 0;
-  font: 500 14px/1.7 var(--korean);
+  font: 500 11.9px/1.7 var(--korean);
   color: var(--body);
 }
 
@@ -802,7 +803,7 @@ main > section {
 }
 
 .family-role {
-  font: 500 14px/1.5 var(--korean);
+  font: 500 11.9px/1.5 var(--korean);
   letter-spacing: .04em;
 }
 
@@ -815,25 +816,18 @@ main > section {
 }
 
 .family-relation {
-  font: 400 14px/1.5 var(--korean);
+  font: 400 11.9px/1.5 var(--korean);
   color: var(--muted);
 }
 
 .family-name {
-  font: 500 24px/1.5 var(--korean);
+  font: 500 20.4px/1.5 var(--korean);
   color: var(--ink);
   letter-spacing: .1em;
   margin: 0;
 }
 
 /* ===== 바로가기 ===== */
-
-.quick-links-section .serif-title { font-size: clamp(44px,11.7vw,52px); }
-
-.quick-links-section .section-korean {
-  margin-top: 12px;
-
-}
 
 .quick-links-grid {
   display: grid;
@@ -900,7 +894,7 @@ main > section {
   color: var(--ink);
   letter-spacing: -.035em;
   white-space: normal;
-  font: 600 15px/1.5 var(--korean);
+  font: 600 12.75px/1.5 var(--korean);
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
@@ -910,7 +904,7 @@ main > section {
   margin-top: 3px;
   color: var(--muted);
   letter-spacing: .015em;
-  font: 600 14px/1.4 var(--sans);
+  font: 600 11.9px/1.4 var(--sans);
   overflow-wrap: anywhere;
 }
 
@@ -948,13 +942,13 @@ main > section {
 .story-photo figcaption {
   text-align: right;
   margin: 10px 0 0;
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .14em;
   color: var(--muted);
 }
 
 .signature span {
-  font: italic 35px var(--serif);
+  font: italic 29.75px var(--serif);
   color: var(--accent);
   margin: 0 9px;
   vertical-align: middle;
@@ -984,7 +978,7 @@ main > section {
   word-break: keep-all;
   color: #564d45;
   max-width: 400px;
-  font: 500 16px/2.05 var(--korean);
+  font: 500 13.6px/2.05 var(--korean);
 }
 
 .story-photo {
@@ -994,7 +988,7 @@ main > section {
 }
 
 .signature {
-  font: 600 18px/1.5 var(--korean);
+  font: 600 15.3px/1.5 var(--korean);
   letter-spacing: .08em;
   margin-top: 18px;
 }
@@ -1034,7 +1028,7 @@ main > section {
   display: block;
   margin: 0 0 12px;
   padding: 0;
-  font: 500 24px/1.3 var(--serif);
+  font: 500 20.4px/1.3 var(--serif);
   letter-spacing: .08em;
   color: var(--accent);
 }
@@ -1056,7 +1050,7 @@ main > section {
 }
 
 .day-number-block strong {
-  font: 500 clamp(48px, 13vw, 62px)/1 var(--serif);
+  font: 500 clamp(40.8px, 11.05vw, 52.7px)/1 var(--serif);
   letter-spacing: -.025em;
   color: var(--ink);
   font-variant-numeric: lining-nums tabular-nums;
@@ -1067,7 +1061,7 @@ main > section {
 }
 
 .day-date-divider {
-  font: 400 32px/1 var(--serif);
+  font: 400 27.2px/1 var(--serif);
   color: #B5AFA8;
   align-self: center;
 }
@@ -1081,7 +1075,7 @@ main > section {
   gap: 9px;
   margin: 0 0 20px;
   color: var(--body);
-  font: 500 16px/1.7 var(--korean);
+  font: 500 13.6px/1.7 var(--korean);
   letter-spacing: -.02em;
 }
 
@@ -1113,7 +1107,7 @@ main > section {
   color: var(--body);
   height: 33px;
   min-height: 33px;
-  font: 500 16px/1 var(--serif);
+  font: 500 13.6px/1 var(--serif);
   font-variant-numeric: lining-nums tabular-nums;
 }
 
@@ -1152,13 +1146,13 @@ main > section {
 }
 
 .day-info strong {
-  font: 600 16px/1.7 var(--korean);
+  font: 600 13.6px/1.7 var(--korean);
   color: var(--ink);
 }
 
 .day-info span {
   color: var(--muted);
-  font: 400 15px/1.7 var(--korean);
+  font: 400 12.75px/1.7 var(--korean);
 }
 
 /* 내 일정에 추가 */
@@ -1171,7 +1165,7 @@ main > section {
   min-height: 46px;
   padding: 12px 38px;
   max-width: 330px;
-  font: 500 14px/1.5 var(--korean);
+  font: 500 11.9px/1.5 var(--korean);
 }
 
 .day-section .line-button span {
@@ -1196,7 +1190,7 @@ main > section {
 .gallery-section { text-align: center; }
 
 .gallery-empty {
-  font: 700 14px/2 var(--korean);
+  font: 700 11.9px/2 var(--korean);
   color: var(--muted);
   margin: 45px auto;
   grid-column: 1/-1;
@@ -1212,7 +1206,7 @@ main > section {
   width: 100%;
   margin: 13px auto 0;
   color: var(--accent);
-  font: 600 14px/1.4 var(--sans);
+  font: 600 11.9px/1.4 var(--sans);
   letter-spacing: .15em;
 }
 
@@ -1264,7 +1258,7 @@ main > section {
 
 .gallery-swipe-hint {
   color: var(--muted);
-  font: 600 14px/1.8 var(--korean);
+  font: 600 11.9px/1.8 var(--korean);
   margin: 13px 0px 0px;
 }
 
@@ -1343,24 +1337,24 @@ main > section {
 }
 
 .venue-card-label {
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .18em;
   color: var(--accent);
 }
 
 .venue-card h3 {
-  font: 600 23px var(--korean);
+  font: 600 19.55px var(--korean);
   margin: 12px 0 6px;
 }
 
 .venue-card > p:nth-of-type(2) {
-  font: 700 16px/1.5 var(--korean);
+  font: 700 13.6px/1.5 var(--korean);
   color: var(--accent);
   margin: 0 0 20px;
 }
 
 .venue-address {
-  font: 500 16px/1.8 var(--korean);
+  font: 500 13.6px/1.8 var(--korean);
   color: var(--body);
   margin-bottom: 26px;
   word-break: keep-all;
@@ -1378,7 +1372,7 @@ main > section {
 .venue-actions > button {
   flex: 1 1 112px;
   max-width: 175px;
-  font-size: 16px;
+  font-size: 13.6px;
   padding: 10px;
   min-width: 0;
   word-break: keep-all;
@@ -1393,13 +1387,13 @@ main > section {
 }
 
 .transport-item h3 {
-  font: 600 18px/1.5 var(--korean);
+  font: 600 15.3px/1.5 var(--korean);
   margin: 0 0 13px;
 }
 
 .transport-item p,
 .transport-item .transit-text {
-  font: 500 16px/1.85 var(--korean);
+  font: 500 13.6px/1.85 var(--korean);
   color: var(--body);
   word-break: keep-all;
   white-space: pre-line;
@@ -1412,7 +1406,7 @@ main > section {
   gap: 8px;
   margin: 6px 0;
   align-items: flex-start;
-  font: 500 16px/1.85 var(--korean);
+  font: 500 13.6px/1.85 var(--korean);
   color: var(--body);
   min-width: 0;
 }
@@ -1426,7 +1420,7 @@ main > section {
   border-radius: 50%;
   background: #7e817b;
   color: white;
-  font: 700 14px/1 var(--sans);
+  font: 700 11.9px/1 var(--sans);
 }
 
 .line-circle.line-4 { background: #64a2c2; }
@@ -1441,7 +1435,7 @@ main > section {
   justify-content: space-between;
   align-items: center;
   cursor: pointer;
-  font: 600 18px/1.5 var(--korean);
+  font: 600 15.3px/1.5 var(--korean);
   min-height: 44px;
   gap: 8px;
 }
@@ -1462,7 +1456,7 @@ main > section {
 }
 .bus-title {
   display: block;
-  font: 600 16px/1.6 var(--korean);
+  font: 600 13.6px/1.6 var(--korean);
   color: var(--accent);
   margin-bottom: 8px;
 }
@@ -1472,7 +1466,7 @@ main > section {
   padding: 20px clamp(12px,4vw,21px);
   text-align: left;
   font-family: var(--korean);
-  font-size: 16px;
+  font-size: 13.6px;
   line-height: 1.85;
   min-width: 0;
   color: var(--body);
@@ -1497,16 +1491,16 @@ main > section {
   margin: 0;
   color: var(--muted);
   letter-spacing: .16em;
-  font: 600 14px / 1.4 var(--sans);
+  font: 600 11.9px / 1.4 var(--sans);
 }
 
 .heart-card strong {
   color: var(--ink);
-  font: 700 16px/1.65 var(--korean);
+  font: 700 13.6px/1.65 var(--korean);
 }
 
 .heart-card > div span {
-  font: 700 14px/1.75 var(--korean);
+  font: 700 11.9px/1.75 var(--korean);
   color: var(--muted);
 }
 
@@ -1526,7 +1520,7 @@ main > section {
 }
 
 .like-button b {
-  font: 600 15px/1 var(--sans);
+  font: 600 12.75px/1 var(--sans);
   color: var(--accent);
 }
 
@@ -1553,7 +1547,7 @@ main > section {
 
 .like-status {
   color: var(--muted);
-  font: 700 11px/1.7 var(--korean);
+  font: 700 10px/1.7 var(--korean);
   min-height: 14px;
   text-align: left;
   margin: 0px 0px 8px;
@@ -1606,7 +1600,7 @@ main > section {
   display: block;
   text-align: center;
   color: var(--muted);
-  font: 600 15px/1.8 var(--korean);
+  font: 600 12.75px/1.8 var(--korean);
 }
 
 .portrait-controls {
@@ -1622,7 +1616,7 @@ main > section {
   text-align: center;
   margin: 0;
   color: var(--muted);
-  font: 500 13px/1.8 var(--korean);
+  font: 500 11.05px/1.8 var(--korean);
   padding: 4px 6px 2px;
 }
 
@@ -1633,7 +1627,7 @@ main > section {
   gap: 9px;
   color: var(--muted);
   padding: 4px 2px 9px;
-  font: 700 14px/1.6 var(--korean);
+  font: 700 11.9px/1.6 var(--korean);
   letter-spacing: 0;
   flex-wrap: wrap;
 }
@@ -1642,7 +1636,7 @@ main > section {
   letter-spacing: 0;
   white-space: nowrap;
   color: var(--muted);
-  font: 700 14px/1.6 var(--korean);
+  font: 700 11.9px/1.6 var(--korean);
 }
 
 .portrait-box {
@@ -1739,7 +1733,7 @@ main > section {
   margin: 0;
   padding: 0 1px;
   transform: translateX(-50%);
-  font: 700 14px/1 var(--korean);
+  font: 700 11.9px/1 var(--korean);
   letter-spacing: -.05em;
   text-align: center;
   color: var(--body);
@@ -1792,7 +1786,7 @@ main > section {
 
 .guest-form-head h3 {
   margin: 0 0 9px;
-  font: 700 18px var(--korean);
+  font: 700 15.3px var(--korean);
 }
 
 .text-field {
@@ -1803,7 +1797,7 @@ main > section {
   min-height: 50px;
   border-radius: 0;
   padding: 14px 15px;
-  font: 500 13px/1.6 var(--korean);
+  font: 500 11.05px/1.6 var(--korean);
   color: var(--ink);
   appearance: none;
   margin-bottom: 13px;
@@ -1823,11 +1817,11 @@ main > section {
 
 .form-submit {
   width: 100%;
-  font-size: 13px;
+  font-size: 11.05px;
 }
 
 .form-notice {
-  font: 500 13px/1.8 var(--korean);
+  font: 500 11.05px/1.8 var(--korean);
   color: var(--muted);
   text-align: center;
   margin: 8px 0 2px;
@@ -1836,7 +1830,7 @@ main > section {
 .form-status {
   min-height: 18px;
   color: var(--accent);
-  font: 700 14px/1.6 var(--korean);
+  font: 700 11.9px/1.6 var(--korean);
   text-align: center;
   margin: 0;
 }
@@ -1846,7 +1840,7 @@ main > section {
 .field-label {
   display: block;
   color: var(--body);
-  font: 700 16px/1.5 var(--korean);
+  font: 700 13.6px/1.5 var(--korean);
   margin-bottom: 9px;
 }
 
@@ -1877,7 +1871,7 @@ main > section {
 
 .character-row-label {
   color: var(--muted);
-  font: 700 14px/1.25 var(--korean);
+  font: 700 11.9px/1.25 var(--korean);
 }
 
 .character-track {
@@ -1945,7 +1939,7 @@ main > section {
 }
 
 .guest-form-head p {
-  font: 700 16px/1.8 var(--korean);
+  font: 700 13.6px/1.8 var(--korean);
   color: var(--muted);
   margin: 0px 0px 9px;
 }
@@ -1959,7 +1953,7 @@ main > section {
 
 .character-picker-hint {
   color: var(--muted);
-  font: 600 14px/1.8 var(--korean);
+  font: 600 11.9px/1.8 var(--korean);
   margin: 0px 0px 7px;
 }
 
@@ -1973,19 +1967,19 @@ main > section {
 /* ===== 방명록 메시지 ===== */
 
 .messages-heading h3 {
-  font: italic 500 29px var(--serif);
+  font: italic 500 24.65px var(--serif);
   margin: 0;
 }
 
 .messages-heading h3 span {
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   color: var(--accent);
 }
 
 .messages-heading button {
   background: none;
   border: 0;
-  font: 700 14px var(--korean);
+  font: 700 11.9px var(--korean);
   color: var(--muted);
   min-height: 44px;
 }
@@ -2005,10 +1999,10 @@ main > section {
   flex-wrap: wrap;
 }
 
-.message-name strong { font: 700 13px/1.5 var(--korean); }
+.message-name strong { font: 700 11.05px/1.5 var(--korean); }
 
 .message-name span {
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   color: var(--muted);
 }
 
@@ -2028,7 +2022,7 @@ main > section {
   border-bottom: 1px solid #B5AFA8;
   background: transparent;
   color: var(--body);
-  font: 700 12px var(--korean);
+  font: 700 10.2px var(--korean);
 }
 
 .message-pagination button:disabled { opacity: .28; }
@@ -2036,7 +2030,7 @@ main > section {
 .message-pagination span {
   color: var(--accent);
   letter-spacing: .13em;
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
 }
 
 .message-copy {
@@ -2095,12 +2089,12 @@ main > section {
   overflow-wrap: anywhere;
   color: var(--body);
   margin: 0;
-  font: 700 12px/1.8 var(--korean);
+  font: 700 10.2px/1.8 var(--korean);
 }
 
 .empty-message {
   text-align: center;
-  font: 700 14px/2 var(--korean);
+  font: 700 11.9px/2 var(--korean);
   color: var(--muted);
   padding: 17px 0;
 }
@@ -2132,7 +2126,7 @@ main > section {
 }
 
 .account-section > p {
-  font: 500 16px/1.8 var(--korean);
+  font: 500 13.6px/1.8 var(--korean);
   color: var(--muted);
   margin: 0 0 21px;
 }
@@ -2151,7 +2145,7 @@ main > section {
   align-items: center;
   justify-content: space-between;
   list-style: none;
-  font: 600 16px/1.5 var(--korean);
+  font: 600 13.6px/1.5 var(--korean);
 }
 
 .account-accordion > summary::-webkit-details-marker { display: none; }
@@ -2169,11 +2163,11 @@ main > section {
 
 .account-entry strong {
   display: block;
-  font: 600 16px/1.5 var(--korean);
+  font: 600 13.6px/1.5 var(--korean);
 }
 
 .account-entry p {
-  font: 600 15px/1.8 var(--korean);
+  font: 600 12.75px/1.8 var(--korean);
   margin: 6px 0 0;
   color: var(--muted);
   overflow-wrap: anywhere;
@@ -2186,7 +2180,7 @@ main > section {
   border: 1px solid #B5AFA8;
   padding: 8px 9px;
   color: var(--body);
-  font: 700 14px var(--korean);
+  font: 700 11.9px var(--korean);
 }
 
 .love-photo {
@@ -2207,14 +2201,14 @@ main > section {
 /* ===== 푸터 ===== */
 
 .site-footer p {
-  font: italic 500 24px / 1.1 var(--serif);
+  font: italic 500 20.4px / 1.1 var(--serif);
   margin: 0px 0px 9px;
 }
 
 .site-footer > span {
   display: block;
   letter-spacing: .14em;
-  font: 500 22px var(--serif);
+  font: 500 18.7px var(--serif);
 }
 
 .site-footer > a {
@@ -2224,7 +2218,7 @@ main > section {
   color: #DDD3D4;
   margin-top: 15px;
   padding-bottom: 4px;
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
 }
 
 .site-footer {
@@ -2263,7 +2257,7 @@ main > section {
   justify-content: space-between;
   min-height: 70px;
   padding: 0 14px;
-  font: 600 14px var(--sans);
+  font: 600 11.9px var(--sans);
   letter-spacing: .12em;
 }
 
@@ -2273,7 +2267,7 @@ main > section {
   border: 1px solid #ffffff75;
   color: white;
   padding: 8px 13px;
-  font: 700 14px var(--korean);
+  font: 700 11.9px var(--korean);
 }
 
 .lightbox-center {
@@ -2311,7 +2305,7 @@ main > section {
   max-width: min(90vw,400px);
   padding: 13px 19px;
   text-align: center;
-  font: 700 14px/1.7 var(--korean);
+  font: 700 11.9px/1.7 var(--korean);
   z-index: 150;
   box-shadow: 0 8px 26px #0003;
   opacity: 0;
@@ -2354,9 +2348,7 @@ main > section {
 }
 
 @media (max-width: 374px) {
-  .hero-names { font-size: 34px; }
-
-  .serif-title { font-size: 46px; }
+  .hero-names { font-size: 28.9px; }
 
   .opening-content {
     padding-left: 12px;
@@ -2389,7 +2381,7 @@ main > section {
     height: 75px;
   }
 
-  .day-number-block strong { font-size: 48px; }
+  .day-number-block strong { font-size: 40.8px; }
 
   .gallery-slide { gap: 16px 8px; }
 

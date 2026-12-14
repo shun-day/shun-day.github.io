@@ -881,31 +881,31 @@
 
 /* ===== 개발자 도구 접근 제한 ===== */
 
-(() => {
-  const warning =
-    '본 모바일 청첩장은 개인정보 보호를 위해\n' +
-    '개발자 도구 사용을 제한하고 있습니다.\n\n' +
-    '신랑·신부 및 하객의 개인정보 보호를 위해\n' +
-    '협조 부탁드립니다.';
+// (() => {
+//   const warning =
+//     '본 모바일 청첩장은 개인정보 보호를 위해\n' +
+//     '개발자 도구 사용을 제한하고 있습니다.\n\n' +
+//     '신랑·신부 및 하객의 개인정보 보호를 위해\n' +
+//     '협조 부탁드립니다.';
 
-  document.addEventListener('keydown', (e) => {
-    const key = e.key.toLowerCase();
-    const modifier = e.ctrlKey || e.metaKey;
+//   document.addEventListener('keydown', (e) => {
+//     const key = e.key.toLowerCase();
+//     const modifier = e.ctrlKey || e.metaKey;
 
-    if (
-      key === 'f12' ||
-      (modifier && e.shiftKey &&
-        ['i', 'j', 'c'].includes(key)) ||
-      (e.metaKey && e.altKey &&
-        ['i', 'j', 'c', 'u'].includes(key)) ||
-      (modifier && key === 'u')
-    ) {
-      e.preventDefault();
-      alert(warning);
-    }
-  });
+//     if (
+//       key === 'f12' ||
+//       (modifier && e.shiftKey &&
+//         ['i', 'j', 'c'].includes(key)) ||
+//       (e.metaKey && e.altKey &&
+//         ['i', 'j', 'c', 'u'].includes(key)) ||
+//       (modifier && key === 'u')
+//     ) {
+//       e.preventDefault();
+//       alert(warning);
+//     }
+//   });
 
-  document.addEventListener('contextmenu', (e) => {
-    e.preventDefault();
-  });
-})();
+//   document.addEventListener('contextmenu', (e) => {
+//     e.preventDefault();
+//   });
+// })();
